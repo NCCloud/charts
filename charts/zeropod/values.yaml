@@ -34,8 +34,12 @@ image:
     tag: 3.19.1
 
 installer:
-  # -- CRIU container image pulled and installed by the installer init container
-  criuImage: ghcr.io/ctrox/zeropod-criu:v4.2.1
+  # CRIU container image pulled and installed by the installer init container
+  criuImage:
+    # -- Repository for the CRIU image
+    repository: ghcr.io/ctrox/zeropod-criu
+    # -- Tag for the CRIU image
+    tag: v4.2.1
 
   # -- Enable the shim to make a capacity request before restoring (experimental)
   capacityRequest: false
