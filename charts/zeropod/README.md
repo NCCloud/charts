@@ -1,6 +1,6 @@
 # zeropod
 
-![Version: 0.2.0](https://img.shields.io/badge/Version-0.2.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.13.0](https://img.shields.io/badge/AppVersion-v0.13.0-informational?style=flat-square)
+![Version: 0.3.0](https://img.shields.io/badge/Version-0.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.13.0](https://img.shields.io/badge/AppVersion-v0.13.0-informational?style=flat-square)
 
 Kubernetes runtime for scaling containers to zero after a certain amount of time of the last TCP connection using CRIU checkpointing
 
@@ -37,7 +37,8 @@ to a few hundred milliseconds, virtually unnoticeable to the user.
 | image.prepareBpfFs.repository | string | `"alpine"` | Repository for the prepare-bpf-fs init container image |
 | image.prepareBpfFs.tag | string | `"3.19.1"` | Tag for the prepare-bpf-fs image |
 | installer.capacityRequest | bool | `false` | Enable the shim to make a capacity request before restoring (experimental) |
-| installer.criuImage | string | `"ghcr.io/ctrox/zeropod-criu:v4.2.1"` | CRIU container image pulled and installed by the installer init container |
+| installer.criuImage.repository | string | `"ghcr.io/ctrox/zeropod-criu"` | Repository for the CRIU image |
+| installer.criuImage.tag | string | `"v4.2.1"` | Tag for the CRIU image |
 | installer.reuseportActivator | bool | `false` | Enable the kernel-based reuseport activator instead of the userspace proxy (experimental, requires Linux 6.6+) |
 | installer.uninstall | bool | `false` | Run the installer in uninstall mode to remove all zeropod files from the host |
 | k3s | bool | `false` | Enable K3s-specific host paths and pass -runtime=k3s to the installer |

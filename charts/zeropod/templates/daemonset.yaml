@@ -37,7 +37,7 @@ spec:
     spec:
       initContainers:
       - args:
-        - -criu-image={{ .Values.installer.criuImage }}
+        - -criu-image={{ .Values.installer.criuImage.repository }}:{{ .Values.installer.criuImage.tag }}
         {{- if $installerHostOptPath }}
         - -host-opt-path={{ $installerHostOptPath }}
         {{- end }}
