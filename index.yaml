@@ -802,6 +802,22 @@ entries:
   zeropod:
   - apiVersion: v2
     appVersion: v0.13.0
+    created: "2026-12-24T11:40:38.772400939Z"
+    description: Kubernetes runtime for scaling containers to zero after a certain
+      amount of time of the last TCP connection using CRIU checkpointing
+    digest: 643973b8270c712551ddcc6b355f5b3bbdca664812a169c141af2861951baad0
+    maintainers:
+    - email: cloud@namecheap.com
+      name: Scholzomat
+    name: zeropod
+    sources:
+    - https://github.com/ctrox/zeropod
+    type: application
+    urls:
+    - https://github.com/NCCloud/charts/releases/download/zeropod-0.3.0/zeropod-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v2
+    appVersion: v0.13.0
     created: "2026-09-28T12:00:19.226859563Z"
     description: Kubernetes runtime for scaling containers to zero after a certain
       amount of time of the last TCP connection using CRIU checkpointing
@@ -912,4 +928,4 @@ entries:
     urls:
     - https://github.com/NCCloud/charts/releases/download/zeropod-0.1.0/zeropod-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-18T14:34:50.967492189Z"
+generated: "2026-12-24T11:40:38.77252857Z"
